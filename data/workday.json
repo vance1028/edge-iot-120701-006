@@ -1,0 +1,199 @@
+{
+  "events": [
+    {
+      "reference": 8,
+      "received": 9,
+      "device": "old",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 65532,
+      "values": [
+        1,
+        73,
+        68,
+        2,
+        19
+      ]
+    },
+    {
+      "reference": 15,
+      "received": 16,
+      "device": "reference",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 24,
+      "values": [
+        3,
+        31,
+        40,
+        15
+      ]
+    },
+    {
+      "reference": 21,
+      "received": 22,
+      "device": "switch",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 23,
+      "values": [
+        2,
+        1,
+        1,
+        40
+      ]
+    },
+    {
+      "reference": 27,
+      "received": 29,
+      "device": "old",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 15,
+      "values": [
+        1,
+        12,
+        55,
+        2,
+        20
+      ]
+    },
+    {
+      "reference": 34,
+      "received": 35,
+      "device": "new",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 29,
+      "values": [
+        2,
+        13,
+        28,
+        32,
+        1,
+        41
+      ]
+    },
+    {
+      "reference": 42,
+      "received": 44,
+      "device": "switch",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 44,
+      "values": [
+        2,
+        2,
+        2,
+        40
+      ]
+    },
+    {
+      "reference": 45,
+      "received": 47,
+      "device": "new",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 40,
+      "values": [
+        2,
+        71,
+        35,
+        18,
+        0,
+        42
+      ]
+    },
+    {
+      "reference": 49,
+      "received": 51,
+      "device": "reference",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 58,
+      "values": [
+        3,
+        33,
+        41,
+        16
+      ]
+    },
+    {
+      "reference": 62,
+      "received": 62,
+      "device": "old",
+      "boot": 1,
+      "sequence": 3,
+      "clock": 50,
+      "values": [
+        1,
+        17,
+        63,
+        1,
+        21
+      ]
+    },
+    {
+      "reference": 74,
+      "received": 74,
+      "device": "new",
+      "boot": 1,
+      "sequence": 3,
+      "clock": 69,
+      "values": [
+        2,
+        17,
+        38,
+        30,
+        1,
+        44
+      ]
+    },
+    {
+      "reference": 21,
+      "received": 80,
+      "device": "switch",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 23,
+      "values": [
+        2,
+        1,
+        1,
+        40
+      ],
+      "relay": "backhaul"
+    }
+  ],
+  "orders": [
+    {
+      "id": "far-watch",
+      "at": 10,
+      "zone": "far",
+      "through": 84
+    },
+    {
+      "id": "dry-splice",
+      "at": 20,
+      "segment": [
+        28,
+        31
+      ],
+      "latest": 72
+    },
+    {
+      "id": "near-review",
+      "at": 32,
+      "zones": [
+        "near-a",
+        "near-b"
+      ],
+      "latest": 76
+    },
+    {
+      "id": "next-coverage",
+      "at": 65,
+      "zone": "far"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "site": {
+    "lengthM": 90,
+    "zones": {
+      "near-a": [
+        8,
+        11
+      ],
+      "near-b": [
+        12,
+        16
+      ],
+      "far": [
+        70,
+        83
+      ]
+    },
+    "pulses": {
+      "short": {
+        "resolutionM": 2,
+        "rangeM": 62
+      },
+      "long": {
+        "resolutionM": 9,
+        "rangeM": 92
+      }
+    },
+    "alternate": {
+      "zone": "far",
+      "sampleSeconds": 24,
+      "validReads": 1
+    },
+    "splice": [
+      28,
+      31
+    ],
+    "farMaxGapSeconds": 26
+  },
+  "devices": [
+    {
+      "name": "old",
+      "wire": "tcp",
+      "writable": true,
+      "width": 5,
+      "fields": "端号、时延槽、强度、脉宽码、周期",
+      "idle": [
+        1,
+        73,
+        68,
+        2,
+        19
+      ],
+      "offset": 65524,
+      "maxErrorSeconds": 1
+    },
+    {
+      "name": "new",
+      "wire": "http",
+      "writable": true,
+      "width": 6,
+      "fields": "端号、时延槽、波段 A 和 B 衰减、质量、周期",
+      "idle": [
+        2,
+        13,
+        28,
+        32,
+        1,
+        41
+      ],
+      "offset": 65531,
+      "maxErrorSeconds": 2
+    },
+    {
+      "name": "switch",
+      "wire": "tcp",
+      "writable": true,
+      "width": 4,
+      "fields": "请求连路、实际连路、端头、命令",
+      "idle": [
+        2,
+        1,
+        1,
+        40
+      ],
+      "offset": 2,
+      "maxErrorSeconds": 3
+    },
+    {
+      "name": "reference",
+      "wire": "http",
+      "writable": false,
+      "width": 4,
+      "fields": "货架号、实测温度下上界、触发号",
+      "idle": [
+        3,
+        31,
+        40,
+        15
+      ],
+      "offset": 9,
+      "maxErrorSeconds": 1
+    }
+  ]
+}
