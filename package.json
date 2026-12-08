@@ -8,6 +8,7 @@
   "type": "module",
   "scripts": {
     "probe": "node bench/probe.mjs",
+    "survey": "node bench/survey.mjs",
     "test": "node --test"
   }
 }
